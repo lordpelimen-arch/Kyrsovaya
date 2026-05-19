@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Veloce | Лучшая пицца с доставкой</title>
+    <style>
+        /* Все стили */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            color: #333;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #e67e22;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+            scroll-margin-top: 80px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #c0392b, #e67e22);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        button {
+            background: #c0392b;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .pizza-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .pizza-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        .pizza-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pizza-card h3 {
+            color: #c0392b;
+            margin-bottom: 10px;
+        }
+
+        .pizza-card .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e67e22;
+            margin: 10px 0;
+        }
+
+        .vegetarian {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+
+
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .pizza-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 15px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="#e67e22" stroke-width="2" fill="#c0392b" />
+                    <path d="M2 17L12 22L22 17" stroke="#e67e22" stroke-width="2" fill="none" />
+                    <path d="M2 12L12 17L22 12" stroke="#e67e22" stroke-width="2" fill="none" />
+                    <circle cx="12" cy="12" r="2.5" fill="#e67e22" />
+                </svg>
+                <span>Pizza Veloce</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="hero">
+                <h1>Самая вкусная Итальянская пицца в Минске</h1>
+                <p>Только свежие ингредиенты, тесто по рецепту прадеда Наварро</p>
+
+            </div>
+
+            <h2>Почему выбирают нас?</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3> Быстрая доставка</h3>
+                    <p>30 минут или пицца бесплатно</p>
+                </div>
+                <div class="feature-card">
+                    <h3> Натуральные продукты</h3>
+                    <p>Почти 100% легальные инградиенты</p>
+                </div>
+                <div class="feature-card">
+                    <h3> Печь на дровах</h3>
+                    <p>Готовим как в 45-том</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2> Наше меню</h2>
+            <div id="pizza-list" class="pizza-grid">
+                <div class="loader">Загрузка...</div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2> О нас</h2>
+            <div class="about-content">
+                <div>
+                    <p>Pizza Veloce ещё не открылась, но мы уже успели придумать многовековую историю и накрутить отзывы
+                    </p>
+                    <ul style="margin-top: 20px;">
+                        <li> Печь на дровах при 350°K</li>
+                        <li> 48-часовая ферментация теста</li>
+                        <li> 5.1 на основе 1500+ отзывов</li>
+                    </ul>
+                </div>
+                <div style="text-align: center;">
+                    <svg width="150" height="150" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="100" r="90" fill="#c0392b" />
+                        <circle cx="100" cy="100" r="65" fill="#e67e22" />
+                        <text x="100" y="115" text-anchor="middle" fill="white" font-size="50">🍕</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 style="text-align: center;">Контакты</h2>
+            <p style="margin-top: 20px; text-align: center;">
+                +375(29)-444-22-44<br>
+                ул. Пиццерийная, 17, Минск
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pizza Veloce. Все права защищены.</p>
+    </footer>
+
+    <script>
+        const xmlData = `<?xml version="1.0" encoding="UTF-8"?>
+    <pizzeria>
+        <pizzas>
+            <pizza id="1">
+                <name>Маргарита Классика</name>
+                <description>Томатный соус, моцарелла, свежие томаты, базилик</description>
+                <price>450</price>
+                <size>30 см</size>
+                <vegetarian>true</vegetarian>
+            </pizza>
+            <pizza id="2">
+                <name>Пепперони Диабло</name>
+                <description>Острый соус, моцарелла, пепперони, перец чили</description>
+                <price>520</price>
+                <size>30 см</size>
+                <vegetarian>false</vegetarian>
+            </pizza>
+            <pizza id="3">
+                <name>Четыре сыра</name>
+                <description>Сливочный соус, моцарелла, пармезан, горгонзола, фета</description>
+                <price>590</price>
+                <size>30 см</size>
+                <vegetarian>true</vegetarian>
+            </pizza>
+            <pizza id="4">
+                <name>Гавайская</name>
+                <description>Томатный соус, моцарелла, курица, ананасы</description>
+                <price>550</price>
+                <size>30 см</size>
+                <vegetarian>false</vegetarian>
+            </pizza>
+            <pizza id="5">
+                <name>Мясное ассорти</name>
+                <description>Томатный соус, моцарелла, ветчина, пепперони, бекон</description>
+                <price>650</price>
+                <size>32 см</size>
+                <vegetarian>false</vegetarian>
+            </pizza>
+            <pizza id="6">
+                <name>Вегетарианская</name>
+                <description>Томатный соус, моцарелла, цукини, перец, грибы, оливки</description>
+                <price>500</price>
+                <size>30 см</size>
+                <vegetarian>true</vegetarian>
+            </pizza>
+        </pizzas>
+    </pizzeria>`;
+
+        // Функция загрузки и отображения пицц
+        function loadPizzas() {
+            const parser = new DOMParser();//создание парсера для xml
+            const xmlDoc = parser.parseFromString(xmlData, 'text/xml');//парсинг
+            const pizzas = xmlDoc.querySelectorAll('pizza');//находит пиццы
+            const pizzaContainer = document.getElementById('pizza-list');//находит контейнеры
+
+            pizzaContainer.innerHTML = '';
+
+            pizzas.forEach((pizza, index) => {//перебираем каждую пиццу
+                const name = pizza.querySelector('name').textContent;//извлекаем данные из xml
+                const description = pizza.querySelector('description').textContent;
+                const price = pizza.querySelector('price').textContent;
+                const size = pizza.querySelector('size').textContent;
+                const isVegetarian = pizza.querySelector('vegetarian').textContent === 'true';
+
+                const card = document.createElement('div');//создание html элемента для карточки
+                card.className = 'pizza-card';
+                //добавляем текста в карточку
+                card.innerHTML = `
+                <h3>${name}</h3>
+                <p>${description}</p>
+                <div class="price">${price} ₽</div>
+                <div class="size">${size}</div>
+                ${isVegetarian ? '<div class="vegetarian">🌱 Вегетарианская</div>' : ''}
+            `;
+
+                pizzaContainer.appendChild(card);//добавляем карточку за страницу
+            });
+        }
+
+        // Загружаем пиццы
+        loadPizzas();
+    </script>
+
+
+
+</body>
+
+</html>
